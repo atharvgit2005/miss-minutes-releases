@@ -7,7 +7,7 @@
     "directDownloadUrl":  "https://github.com/atharvgit2005/miss-minutes-releases/releases/download/v1.7.0/MissMinutes.apk",
     "websiteApkUrl":  "https://github.com/atharvgit2005/miss-minutes-releases/releases/latest/download/MissMinutes.apk",
     "fallbackCdnUrl":  "https://raw.githubusercontent.com/atharvgit2005/miss-minutes-releases/main/releases/mobile/MissMinutes.apk",
-    "fileSize":  65571259,
+    "fileSize":  65571531,
     "changelog":  [
                       "Zero-Token 1-Tap Cloud OAuth for Google (Gmail \u0026 Calendar), GitHub, Slack, Notion, and Linear",
                       "In-Chat 1-Tap Connect Cards: Connect integrations directly inside chat bubbles and immediately resume tasks",
